@@ -3,7 +3,6 @@
 A standalone [pi-coding-agent](https://github.com/earendil-works/pi-coding-agent) extension that renders a live right-side sidebar panel in the TUI, showing your current **Todos**, **Sub-agents**, **LSP servers** and **MCP servers** at a glance.
 
 [![npm version](https://img.shields.io/npm/v/@aiwayds/pi-sidebar-panel)](https://www.npmjs.com/package/@aiwayds/pi-sidebar-panel)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## Features
 
@@ -105,4 +104,4 @@ npm run typecheck # tsc --noEmit
 
 ## License
 
-MIT
+Licensed under the [Apache 2.0-NC License](./LICENSE) (identifier: LicenseRef-Apache-2.0-NC; NC = No Claude, not Non-Commercial). Source-available, not OSI-approved open source. The license text comes from [try-works/apachenc](https://github.com/try-works/apachenc) with its optional automated-agent notice removed. Copyright 2026 fan56.

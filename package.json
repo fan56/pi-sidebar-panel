@@ -10,7 +10,7 @@
     "todos",
     "tui"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "fan56",
   "main": "extensions/index.ts",
   "files": [
